@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Opus 与 Sonnet 重构费用 | AI Cost Bench</title>
+<meta name="description" content="每月 1500 次请求，每次输入 30000、输出 4000 token。Claude Opus 5.6 费用 $300.00，Claude Sonnet 5.6 费用 $150.00。">
+<link rel="canonical" href="https://yyh12366.github.io/ai-cost-bench/zh/claude-opus-vs-sonnet-refactoring/">
+<link rel="alternate" hreflang="en" href="https://yyh12366.github.io/ai-cost-bench/claude-opus-vs-sonnet-refactoring/">
+<link rel="alternate" hreflang="zh-CN" href="https://yyh12366.github.io/ai-cost-bench/zh/claude-opus-vs-sonnet-refactoring/">
+<link rel="icon" href="../../icon.svg"><link rel="stylesheet" href="../../style.css">
+</head><body>
+<header><nav><a class="brand" href="../"><img width="33" height="33" src="../../icon.svg" alt="">AI Cost Bench</a>
+<a class="nav" href="../#calculator">计算器</a>
+<a class="nav" href="../#compare">费用对比</a>
+<a class="nav" href="../#pricing">价格表</a>
+<a id="language" href="../../claude-opus-vs-sonnet-refactoring/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M12 2a10 10 0 1 0 .01 0M2 12h20M12 2q-9 10 0 20 9-10 0-20"/></svg>English</a>
+</nav></header>
+<main><article>
+   <a href="../#compare">← 所有对比</a>
+   <h1>Claude Opus 与 Sonnet 重构费用</h1><p>每月 1500 次请求，每次输入 30000、输出 4000 token。Claude Opus 5.6 费用 $300.00，Claude Sonnet 5.6 费用 $150.00。</p>
+   <div class="pair"><div class="panel"><h2>Claude Opus 5.6</h2><strong>$300.00</strong>
+   <p>$4 / $20 每百万 token</p>
+   官方价格核对 <a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener noreferrer">2026-12-22 ↗</a></div><div class="panel"><h2>Claude Sonnet 5.6</h2><strong>$150.00</strong>
+   <p>$2 / $10 每百万 token</p>
+   官方价格核对 <a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener noreferrer">2026-12-22 ↗</a></div></div>
+   <h2>每月差额 · $150.00</h2>
+   <p>重构往往比审查生成更多代码。输出预算需覆盖重写文件和重试。同等用量下，Sonnet 试两轮的成本等于 Opus 一轮。</p>
+   <a class="cta" href="../#bill=code,50,30000,4000,opus,sonnet,opus,opus,100,0">修改用量并试算 →</a>
+   <h2>计算方法</h2>
+   <p>Claude Opus 5.6 · 1500 × (30000 × $4 + 4000 × $20) ÷ 1,000,000 = $300.00</p><p>Claude Sonnet 5.6 · 1500 × (30000 × $2 + 4000 × $10) ÷ 1,000,000 = $150.00</p>
+   <p>每百万未缓存输入 / 输出 token 的美元价，含计费推理。按全球标准文本费率，不计批处理折扣、工具、税费或订阅。Haiku 单次提示限十万 token。DeepSeek 峰时为工作日 UTC 01–04 和 06–10，中国法定节假日除外。</p>
+   <p>仅按相同用量比较，切换前请用实际任务检查输出质量。</p>
+   <h2>相关对比</h2>
+   <p><a href="../claude-vs-codex-coding-agents/">Claude 与 Codex 编程智能体成本 →</a></p><p><a href="../gpt-6-3-astra-vs-sol-code-review/">GPT-6.3 Astra 与 Sol 代码审查费用 →</a></p></article></main>
+<footer>AI Cost &amp; Routing Bench <a href="../../prices.json">下载费率 ↗</a></footer>
+<template id="sponsor"></template><template id="affiliate"></template>
+<script>
+if(location.protocol==='file:') for(const link of document.links) {
+  const url=new URL(link.href)
+  if(url.protocol==='file:' && url.pathname.endsWith('/')) {url.pathname+='index.html';link.href=url}
+}
+</script>
+
+</body></html>

@@ -1,0 +1,155 @@
+{
+  "sol": {
+    "name": "GPT-6.2 Sol · Codex",
+    "input": 2,
+    "output": 10,
+    "unit": "USD/1M tokens",
+    "source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+    "checked": "2026-12-22"
+  },
+  "astra": {
+    "name": "GPT-6.3 Astra",
+    "input": 8,
+    "output": 40,
+    "unit": "USD/1M tokens",
+    "source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+    "checked": "2026-12-22"
+  },
+  "opus": {
+    "name": "Claude Opus 5.6",
+    "input": 4,
+    "output": 20,
+    "unit": "USD/1M tokens",
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "checked": "2026-12-22"
+  },
+  "sonnet": {
+    "name": "Claude Sonnet 5.6",
+    "input": 2,
+    "output": 10,
+    "unit": "USD/1M tokens",
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "checked": "2026-12-22"
+  },
+  "haiku": {
+    "name": "Claude Haiku 5.5",
+    "input": 0.1,
+    "output": 0.5,
+    "unit": "USD/1M tokens",
+    "maxInput": 100000,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "checked": "2026-12-22"
+  },
+  "lite": {
+    "name": "Gemini 3.1 Flash-Lite",
+    "input": 0.25,
+    "output": 1.5,
+    "unit": "USD/1M tokens",
+    "source": "https://cloud.google.com/model-garden/pricing",
+    "checked": "2026-12-22"
+  },
+  "flash": {
+    "name": "Gemini 3.5 Flash-Lite",
+    "input": 0.3,
+    "output": 2.5,
+    "unit": "USD/1M tokens",
+    "source": "https://cloud.google.com/model-garden/pricing",
+    "checked": "2026-12-22"
+  },
+  "veo": {
+    "name": "Veo 3.1",
+    "second": 0.4,
+    "unit": "USD/s",
+    "scope": "720p, no video input",
+    "audio": true,
+    "source": "https://cloud.google.com/model-garden/pricing",
+    "checked": "2026-12-22"
+  },
+  "fast": {
+    "name": "Veo 3.1 Fast",
+    "second": 0.1,
+    "unit": "USD/s",
+    "scope": "720p, no video input",
+    "audio": true,
+    "source": "https://cloud.google.com/model-garden/pricing",
+    "checked": "2026-12-22"
+  },
+  "deep": {
+    "name": "DeepSeek V4.1 Flash",
+    "input": 0.3,
+    "output": 1.2,
+    "unit": "USD/1M tokens",
+    "period": "peak",
+    "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "checked": "2026-12-22"
+  },
+  "night": {
+    "name": "DeepSeek V4.1 Flash",
+    "input": 0.15,
+    "output": 0.6,
+    "unit": "USD/1M tokens",
+    "period": "off-peak",
+    "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "checked": "2026-12-22"
+  },
+  "pro": {
+    "name": "DeepSeek V4 Pro",
+    "input": 1.32,
+    "output": 3.96,
+    "unit": "USD/1M tokens",
+    "period": "peak",
+    "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "checked": "2026-12-22"
+  },
+  "off": {
+    "name": "DeepSeek V4 Pro",
+    "input": 0.66,
+    "output": 1.98,
+    "unit": "USD/1M tokens",
+    "period": "off-peak",
+    "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "checked": "2026-12-22"
+  },
+  "kling": {
+    "name": "Kling 4.0",
+    "second": 0.157,
+    "unit": "USD/s",
+    "scope": "720p, no video input",
+    "billing": "Balance, SDR",
+    "source": "https://kling.ai/dev/pricing",
+    "checked": "2026-12-22"
+  },
+  "quick": {
+    "name": "Kling 4.0 Flash",
+    "second": 0.094,
+    "unit": "USD/s",
+    "scope": "720p, no video input",
+    "billing": "Balance, SDR",
+    "source": "https://kling.ai/dev/pricing",
+    "checked": "2026-12-22"
+  },
+  "seed": {
+    "name": "Seedance 2.6",
+    "second": 0.253,
+    "unit": "USD/s",
+    "scope": "720p, no video input",
+    "estimate": "16:9, 5s",
+    "source": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing",
+    "checked": "2026-12-22"
+  },
+  "seedflash": {
+    "name": "Seedance 2.6 Flash",
+    "second": 0.102,
+    "unit": "USD/s",
+    "scope": "720p, no video input",
+    "estimate": "16:9, 5s",
+    "source": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing",
+    "checked": "2026-12-22"
+  },
+  "sora": {
+    "name": "Sora",
+    "discontinued": "2026-09-24",
+    "source": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "checked": "2026-12-22"
+  }
+}

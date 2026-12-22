@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude 与 Codex 编程智能体成本 | AI Cost Bench</title>
+<meta name="description" content="每月 3600 次请求，每次输入 12000、输出 2000 token。Claude Opus 5.6 费用 $316.80，GPT-6.2 Sol · Codex 费用 $158.40。">
+<link rel="canonical" href="https://yyh12366.github.io/ai-cost-bench/zh/claude-vs-codex-coding-agents/">
+<link rel="alternate" hreflang="en" href="https://yyh12366.github.io/ai-cost-bench/claude-vs-codex-coding-agents/">
+<link rel="alternate" hreflang="zh-CN" href="https://yyh12366.github.io/ai-cost-bench/zh/claude-vs-codex-coding-agents/">
+<link rel="icon" href="../../icon.svg"><link rel="stylesheet" href="../../style.css">
+</head><body>
+<header><nav><a class="brand" href="../"><img width="33" height="33" src="../../icon.svg" alt="">AI Cost Bench</a>
+<a class="nav" href="../#calculator">计算器</a>
+<a class="nav" href="../#compare">费用对比</a>
+<a class="nav" href="../#pricing">价格表</a>
+<a id="language" href="../../claude-vs-codex-coding-agents/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M12 2a10 10 0 1 0 .01 0M2 12h20M12 2q-9 10 0 20 9-10 0-20"/></svg>English</a>
+</nav></header>
+<main><article>
+   <a href="../#compare">← 所有对比</a>
+   <h1>Claude 与 Codex 编程智能体成本</h1><p>每月 3600 次请求，每次输入 12000、输出 2000 token。Claude Opus 5.6 费用 $316.80，GPT-6.2 Sol · Codex 费用 $158.40。</p>
+   <div class="pair"><div class="panel"><h2>Claude Opus 5.6</h2><strong>$316.80</strong>
+   <p>$4 / $20 每百万 token</p>
+   官方价格核对 <a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener noreferrer">2026-12-22 ↗</a></div><div class="panel"><h2>GPT-6.2 Sol · Codex</h2><strong>$158.40</strong>
+   <p>$2 / $10 每百万 token</p>
+   官方价格核对 <a href="https://developers.openai.com/api/docs/models/gpt-6.2-sol" target="_blank" rel="noopener noreferrer">2026-12-22 ↗</a></div></div>
+   <h2>每月差额 · $158.40</h2>
+   <p>把每轮工具调用计作一次请求。未命中缓存时，五轮修复会重复发送五次项目上下文。可用 Sol 写初稿，把高风险变更留给 Opus 复核。</p>
+   <a class="cta" href="../#bill=code,120,12000,2000,opus,sol,opus,opus,100,0">修改用量并试算 →</a>
+   <h2>计算方法</h2>
+   <p>Claude Opus 5.6 · 3600 × (12000 × $4 + 2000 × $20) ÷ 1,000,000 = $316.80</p><p>GPT-6.2 Sol · Codex · 3600 × (12000 × $2 + 2000 × $10) ÷ 1,000,000 = $158.40</p>
+   <p>每百万未缓存输入 / 输出 token 的美元价，含计费推理。按全球标准文本费率，不计批处理折扣、工具、税费或订阅。Haiku 单次提示限十万 token。DeepSeek 峰时为工作日 UTC 01–04 和 06–10，中国法定节假日除外。</p>
+   <p>仅按相同用量比较，切换前请用实际任务检查输出质量。</p>
+   <h2>相关对比</h2>
+   <p><a href="../gpt-6-3-astra-vs-sol-code-review/">GPT-6.3 Astra 与 Sol 代码审查费用 →</a></p><p><a href="../claude-opus-vs-sonnet-refactoring/">Claude Opus 与 Sonnet 重构费用 →</a></p></article></main>
+<footer>AI Cost &amp; Routing Bench <a href="../../prices.json">下载费率 ↗</a></footer>
+<template id="sponsor"></template><template id="affiliate"></template>
+<script>
+if(location.protocol==='file:') for(const link of document.links) {
+  const url=new URL(link.href)
+  if(url.protocol==='file:' && url.pathname.endsWith('/')) {url.pathname+='index.html';link.href=url}
+}
+</script>
+
+</body></html>
