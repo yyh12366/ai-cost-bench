@@ -17,7 +17,7 @@ function bill(prices, key, values) {
       ![daily, input, output, first, second].every(n => Number.isInteger(n) && n >= 0) ||
       daily > 1e6 || input > (video ? 3600 : 100000) || output > (video ? 0 : 100000) ||
       first + second > 100 || ![base,a,b,c].every(id => Object.hasOwn(prices,id) &&
-        !prices[id].discontinued && !!prices[id].second === video)) throw RangeError('Invalid workload')
+        !prices[id].discontinued && prices[id].unit.startsWith('USD/') && !!prices[id].second === video)) throw RangeError('Invalid workload')
   const shares = [first, second, 100 - first - second]
   const monthly = id => cost(prices[id], daily * 30, input, output)
   const single = monthly(base)
